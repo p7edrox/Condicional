@@ -2,7 +2,7 @@ import Button from "./evento/Button"
 
 function Moto(){
     function primeiraMoto(){
-        console.log(`Tiger sport`)
+        console.log(`Tiger 900`)
     }
     return(
         <>

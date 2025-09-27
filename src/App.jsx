@@ -1,21 +1,21 @@
 import './App.css'
-import Banana from './componentes/Banana'
-import Carro from './componentes/Carro'
-import Condicional from './componentes/Condicional'
-import Evento from './componentes/Evento'
+import Celular from './componentes/celular'
+import Festa from './componentes/Festa'
+import Fifa from './componentes/Fifa'
+import Jogo from './componentes/Jogo'
 import Moto from './componentes/Moto'
-import Bike from './componentes/Bike'
+import Condicional from './componentes/Condicional'
 
 function App() {
   return (
     <div className='app'>
       <h1>Renderização de Condição</h1>
       <Condicional/>
-      <Evento/>
+      <Celular/>
       <Moto/>
-      <Carro/>
-      <Bike/>
-      <Banana/>
+      <Festa/>
+      <Fifa/>
+      <Jogo/>
     </div>
   )
 }
